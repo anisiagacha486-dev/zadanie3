@@ -1,0 +1,11 @@
+# Создаём файл игнорирования системного мусора
+cat << 'EOF' > .gitignore
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
+EOF
+
+# Создаём описание проекта (README)
+echo "# Задание 3: Работа с репозиторием GitHub" > README.md
