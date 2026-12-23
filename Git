@@ -1,0 +1,9 @@
+# Указываем имя и почту (подставьте свою почту от GitHub)
+git config --global user.name "anisiagacha486-dev"
+git config --global user.email "ваша_почта@example.com"
+
+# Инициализируем локальный репозиторий
+git init
+
+# Переименовываем основную ветку в main (стандарт GitHub)
+git branch -M main
